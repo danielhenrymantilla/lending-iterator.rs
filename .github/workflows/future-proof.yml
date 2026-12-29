@@ -21,7 +21,7 @@ jobs:
           - macos-latest
           - windows-latest
         rust-toolchains:
-          - 1.57.0
+          - 1.92.0
           - stable
           - beta
           - nightly
@@ -50,7 +50,7 @@ jobs:
           args: ${{ matrix.cargo-locked }} --features better-docs
 
       - name: Cargo test (embed `README.md` + UI)
-        if: matrix.rust-toolchains != '1.57.0'
+        if: matrix.rust-toolchains != '1.92.0'
         uses: actions-rs/cargo@v1
         env:
           RUSTC_BOOTSTRAP: 1

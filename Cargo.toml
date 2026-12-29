@@ -15,7 +15,7 @@ repository = "https://github.com/danielhenrymantilla/lending-iterator.rs"
 documentation = "https://docs.rs/lending-iterator"
 readme = "README.md"
 
-rust-version = "1.57.0"
+rust-version = "1.92.0"
 
 description = "Fully general lending iterators in stable rust: windows_mut!"
 keywords = [

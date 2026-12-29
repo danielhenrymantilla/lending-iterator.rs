@@ -6,7 +6,7 @@ https://github.com/danielhenrymantilla/lending-iterator.rs)
 https://crates.io/crates/lending-iterator)
 [![Documentation](https://docs.rs/lending-iterator/badge.svg)](
 https://docs.rs/lending-iterator)
-[![MSRV](https://img.shields.io/badge/MSRV-1.57.0-white)](
+[![MSRV](https://img.shields.io/badge/MSRV-1.92.0-white)](
 https://gist.github.com/danielhenrymantilla/8e5b721b3929084562f8f65668920c33)
 [![unsafe forbidden](https://img.shields.io/badge/unsafe-forbidden-success.svg)](
 https://github.com/rust-secure-code/safety-dance/)
