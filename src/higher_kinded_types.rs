@@ -407,13 +407,3 @@ type HKTRefMut<T : ?Sized> = HKT!(&mut T);
 #[doc(inline)]
 pub
 use crate::lending_iterator::r#dyn::HKTItem;
-
-cfg_match! {
-    feature = "better-docs" => {},
-    _ => {
-        pub use macro_imports_helper::{Apply, HKT};
-        mod macro_imports_helper {
-            pub use {Apply, HKT};
-        }
-    },
-}

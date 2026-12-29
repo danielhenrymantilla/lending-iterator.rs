@@ -122,36 +122,26 @@ dependencies = [
 
 [[package]]
 name = "lending-iterator"
-version = "0.1.8"
+version = "0.1.9"
 dependencies = [
  "extension-traits",
  "futures",
  "lending-iterator",
  "lending-iterator-proc_macros",
- "macro-vis",
  "macro_rules_attribute",
  "never-say-never",
  "nougat",
+ "pastey",
  "polonius-the-crab",
 ]
 
 [[package]]
 name = "lending-iterator-proc_macros"
-version = "0.1.8"
+version = "0.1.9"
 dependencies = [
  "proc-macro2",
  "quote",
  "syn",
-]
-
-[[package]]
-name = "macro-vis"
-version = "0.1.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ce501641c89150590dd52eb8b38cf2e9208c9015998e889f1142d7914b32c34f"
-dependencies = [
- "proc-macro2",
- "quote",
 ]
 
 [[package]]

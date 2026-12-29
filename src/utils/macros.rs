@@ -5,6 +5,7 @@ macro_rules! match_ {(
     __recurse__! { $($input)* }
 )}
 
+#[allow(unused)]
 macro_rules! cfg_match {
     ({ $($tt:tt)* }) => ({ cfg_match! { $($tt)* } });
     (_ => { $($expansion:tt)* } $(,)?) => ( $($expansion)* );
@@ -17,16 +18,19 @@ macro_rules! cfg_match {
     );
 }
 
-attribute_alias! {
-    #[apply(public_macro!)] =
-        #[cfg_attr(feature = "better-docs",
-            ::macro_vis::macro_vis(pub),
-        )]
-        #[cfg_attr(not(feature = "better-docs"),
-            macro_export,
-        )]
-    ;
-}
+macro_rules! public_macro {(
+    $(#$attr:tt)*
+    macro_rules! $macro_name:ident $macro_rules:tt
+) => (
+    ::pastey::paste! {
+        $(#$attr)*
+        #[doc(hidden)] #[macro_export]
+        macro_rules! [< ඩ $macro_name >] $macro_rules
+
+        #[doc(inline)]
+        pub use [< ඩ $macro_name >] as $macro_name;
+    }
+)}
 
 attribute_alias! {
     #[apply(cfg_alloc)] =
