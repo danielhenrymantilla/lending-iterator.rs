@@ -9,7 +9,7 @@ use {
         Never as ǃ,
     },
     ::nougat::{
-        *,
+        gat, Gat,
     },
     crate::{
         higher_kinded_types::{*, Apply as A, HKTItem},
