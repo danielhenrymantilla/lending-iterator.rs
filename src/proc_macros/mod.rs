@@ -52,7 +52,7 @@ fn HKT (
 }
 
 fn hkt_lifetime(span: Span) -> Lifetime {
-    Lifetime::new("'ඞ", span)
+    Lifetime::new("'ඩ", span)
 }
 
 fn HKT_impl (

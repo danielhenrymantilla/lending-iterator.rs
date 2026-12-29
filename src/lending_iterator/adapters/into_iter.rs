@@ -22,7 +22,7 @@ for
     IntoIter<I>
 where
     for<'any>
-        I : LendingIteratorඞItem<'any, T = Item>
+        I : LendingIteratorඩItem<'any, T = Item>
     ,
 {
     type Item = Item;

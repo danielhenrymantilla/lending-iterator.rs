@@ -7,7 +7,7 @@ name = "lending-iterator"
 authors = [
     "Daniel Henry-Mantilla <daniel.henry.mantilla@gmail.com>",
 ]
-version = "0.1.7"  # Keep in sync
+version = "0.1.8"  # Keep in sync
 edition = "2021"
 
 license = "Zlib OR MIT OR Apache-2.0"
@@ -15,7 +15,7 @@ repository = "https://github.com/danielhenrymantilla/lending-iterator.rs"
 documentation = "https://docs.rs/lending-iterator"
 readme = "README.md"
 
-rust-version = "1.57.0"
+rust-version = "1.92.0"
 
 description = "Fully general lending iterators in stable rust: windows_mut!"
 keywords = [
@@ -46,9 +46,9 @@ ui-tests = [
 
 [dependencies]
 extension-traits.version = "1.0.1"
-macro_rules_attribute.version = "0.1.2"
+macro_rules_attribute.version = "0.2.3"
 never-say-never.version = "6.6.666"
-nougat.version = "0.2.4"
+nougat.version = "0.2.5"
 polonius-the-crab.version = "0.2.1"
 
 futures.optional = true
@@ -58,7 +58,7 @@ macro-vis.version = "0.1.1"
 
 [dependencies.lending-iterator-proc_macros]
 path = "src/proc_macros"
-version = "0.1.7"  # Keep in sync
+version = "0.1.8"  # Keep in sync
 
 [dev-dependencies]
 lending-iterator.path = "."

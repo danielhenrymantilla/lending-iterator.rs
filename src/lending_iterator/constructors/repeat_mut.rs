@@ -2,7 +2,7 @@
 #[cfg(any())]
 pub
 fn repeat_mut<State> (state: State)
-  -> impl for<'any> LendingIteratorඞItem<'any, T = &'any mut State>
+  -> impl for<'any> LendingIteratorඩItem<'any, T = &'any mut State>
         + LendingIterator
 {
     from_fn::<HKT!(&mut State), _, _>(state, |it| Some(it))
