@@ -129,7 +129,7 @@ dependencies = [
  "lending-iterator",
  "lending-iterator-proc_macros",
  "macro-vis",
- "macro_rules_attribute 0.1.2",
+ "macro_rules_attribute",
  "never-say-never",
  "nougat",
  "polonius-the-crab",
@@ -156,29 +156,13 @@ dependencies = [
 
 [[package]]
 name = "macro_rules_attribute"
-version = "0.1.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "258c86475e1616d6f2d8f5227cfaabd3dae1f6d5388b9597df8a199d4497aba7"
-dependencies = [
- "macro_rules_attribute-proc_macro 0.1.2",
- "paste",
-]
-
-[[package]]
-name = "macro_rules_attribute"
 version = "0.2.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b3ae8f6d608c795738406608304d30a2dfbdc8e58e44f7ba43236da5208ded3c"
 dependencies = [
- "macro_rules_attribute-proc_macro 0.2.3",
+ "macro_rules_attribute-proc_macro",
  "pastey",
 ]
-
-[[package]]
-name = "macro_rules_attribute-proc_macro"
-version = "0.1.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f26a8d2502d5aa4d411ef494ba7470eb299f05725179ce3b5de77aa01a9ffdea"
 
 [[package]]
 name = "macro_rules_attribute-proc_macro"
@@ -204,7 +188,7 @@ version = "0.2.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ba29ced266f073f7bbdc9288b6f48f19023e5a59e8161c056f6601812ef594da"
 dependencies = [
- "macro_rules_attribute 0.2.3",
+ "macro_rules_attribute",
  "nougat-proc_macros",
 ]
 
@@ -218,12 +202,6 @@ dependencies = [
  "quote",
  "syn",
 ]
-
-[[package]]
-name = "paste"
-version = "1.0.7"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0c520e05135d6e763148b6426a837e239041653ba7becd2e538c076c738025fc"
 
 [[package]]
 name = "pastey"
