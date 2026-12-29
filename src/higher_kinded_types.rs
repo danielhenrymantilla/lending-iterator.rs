@@ -126,7 +126,7 @@ macro_rules! HKT {
             //
             // So fall back to manually uneliding the lifetimes using a
             // proc-macro 😔.
-            <'ඞ /* ' */> => $crate::ඞ::lending_iterator_proc_macros::HKT!($T)
+            <'ඩ /* ' */> => $crate::ඩ::lending_iterator_proc_macros::HKT!($T)
         )
     );
 }
@@ -205,7 +205,7 @@ macro_rules! Apply {
     (
         $($fallback_to_tt_munching_input:tt)*
     ) => (
-        $crate::ඞ_munch_Apply! {
+        $crate::ඩ_munch_Apply! {
             [acc: ]
             $($fallback_to_tt_munching_input)*
         }
@@ -213,13 +213,13 @@ macro_rules! Apply {
 }
 
 #[doc(hidden)] /** Not part of the public API */ #[macro_export]
-macro_rules! ඞ_munch_Apply {
+macro_rules! ඩ_munch_Apply {
     // Trailing comma case.
     (
         $acc:tt
         <$lt:lifetime> ,
     ) => (
-        $crate::ඞ_munch_Apply! {
+        $crate::ඩ_munch_Apply! {
             $acc
             <$lt>
         }
@@ -231,7 +231,7 @@ macro_rules! ඞ_munch_Apply {
         $a:tt $b:tt $c:tt // More than 3 (`<` `'lt` `>`) tokens left.
         $($rest:tt)*
     ) => (
-        $crate::ඞ_munch_Apply! {
+        $crate::ඩ_munch_Apply! {
             [acc: $($T)* $current ]
             $a $b $c $($rest)*
         }
@@ -247,7 +247,7 @@ macro_rules! ඞ_munch_Apply {
     (
         $($bad_input:tt)*
     ) => (
-        $crate::ඞ::core::compile_error! {
+        $crate::ඩ::core::compile_error! {
             "Usage: `Apply!(Type<'lifetime>)`"
         }
     );
@@ -355,14 +355,14 @@ macro_rules! ඞ_munch_Apply {
        |         ^^^^^^^^^^^^^ expected type parameter `Item`, found enum `lending_iterator::HKT`
        |
        = note: expected struct `Box<(dyn LendingIteratorDyn<Item = Item> + 'usability)>`
-                  found struct `Box<dyn LendingIteratorDyn<Item = lending_iterator::HKT<(dyn for<'ඞ> WithLifetime<'ඞ, for<'ඞ> T = <Item as WithLifetime<'ඞ>>::T> + 'static)>>>`
+                  found struct `Box<dyn LendingIteratorDyn<Item = lending_iterator::HKT<(dyn for<'ඩ> WithLifetime<'ඩ, for<'ඩ> T = <Item as WithLifetime<'ඩ>>::T> + 'static)>>>`
     ``` */
 ///
 /// Mostly, notice the mismatch with `Item`:
 ///
 /// ```rust
 /// # #[cfg(any())] macro_rules! ignore {
-/// lending_iterator::HKT<(dyn for<'ඞ> WithLifetime<'ඞ, /* for<'ඞ> */ T = <Item as WithLifetime<'ඞ>>::T> + 'static)>
+/// lending_iterator::HKT<(dyn for<'ඩ> WithLifetime<'ඩ, /* for<'ඩ> */ T = <Item as WithLifetime<'ඩ>>::T> + 'static)>
 /// // i.e.
 /// lending_iterator::HKT<(dyn for<'n> WithLifetime<'n, T = Apply!(Item<'n>)>)>
 /// // i.e.

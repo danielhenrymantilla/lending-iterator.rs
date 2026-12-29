@@ -31,7 +31,7 @@ fn _check2<'I, I : 'I + LendingIterator + Send, Item : HKT> (i: I)
 where
     I : LendingIteratorDyn<Item = CanonicalHKT<Item>>,
     // for<'any>
-    //     I : LendingIteratorඞItem<'any, T = A!(Item<'any>)>
+    //     I : LendingIteratorඩItem<'any, T = A!(Item<'any>)>
     // ,
 {
     let i: Box<dyn

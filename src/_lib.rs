@@ -152,7 +152,7 @@ mod prelude;
 
 // macro internals
 #[doc(hidden)] /** Not part of the public API */ pub
-mod ඞ {
+mod ඩ {
     pub use {
         ::core::{ // or `std`
             self,
@@ -166,7 +166,7 @@ mod ඞ {
 #[doc(hidden)] /** Not part of the public API */ pub
 enum HKT<T : ?Sized> {
     HKT,
-    _ඞ((
+    _ඩ((
         ::never_say_never::Never,
         ::core::marker::PhantomData<T>,
     )),

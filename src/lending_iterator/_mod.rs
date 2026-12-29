@@ -70,9 +70,9 @@ $($($if_better_docs)?
     /// the `notable_trait` feature greatly improving the readability of
     /// [`LendingIterator`]'s adapters.
     #[doc(notable_trait)]
-    pub trait LendingIteratorඞItem<'next, Bounds = &'next Self> {
+    pub trait LendingIteratorඩItem<'next, Bounds = &'next Self> {
         /// The "output" of this whole hand-rolled GAT:
-        /// think of `LendingIteratorඞItem<'lt>::T` as of `LendingIterator::Item<'lt>`.
+        /// think of `LendingIteratorඩItem<'lt>::T` as of `LendingIterator::Item<'lt>`.
         ///
         /// ⚠️ **NEVER NAME THIS TRAIT OR ASSOC TYPE DIRECTLY** ⚠️ yadda yadda.
         type T;
@@ -180,9 +180,9 @@ type Item<'lt, I : LendingIterator> =
 ///
 ///   - The current implementation of [`::nougat`] uses a helper _higher-order_
 ///     super-trait, called
-///     <code>for\<\'any\> [LendingIteratorඞItem]\<\'any\></code>, which has,
+///     <code>for\<\'any\> [LendingIteratorඩItem]\<\'any\></code>, which has,
 ///     itself, a non-generic associated type, `::T`. That way,
-///     `LendingIteratorඞItem<'next>::T` plays the role of
+///     `LendingIteratorඩItem<'next>::T` plays the role of
 ///     `LendingIterator::Item<'next>`.
 ///
 ///     **BUT THIS MAY change within semver-compatible changes of `nougat`**
@@ -228,7 +228,7 @@ pub
 trait LendingIterator
 where
     $($($if_better_docs)?
-        Self : for<'next> LendingIteratorඞItem<'next>,
+        Self : for<'next> LendingIteratorඩItem<'next>,
     )?
 {
     $($($if_not_better_docs)?
@@ -621,7 +621,7 @@ where
         self: Self,
     ) -> IntoIter<Self>
     where
-        Self : for<'any> LendingIteratorඞItem<'any, T = Item>,
+        Self : for<'any> LendingIteratorඩItem<'any, T = Item>,
         Self : Sized,
     {
         IntoIter(self)
