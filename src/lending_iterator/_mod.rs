@@ -427,7 +427,7 @@ where
     }
 
     /// [`LendingIterator`] counterpart of [`Iterator::skip_while()`].
-    #[cfg(TODO)]
+    #[cfg(false)] // TODO
     fn skip_while<F> (
         self: Self,
         predicate: F,
@@ -454,7 +454,7 @@ where
     }
 
     /// [`LendingIterator`] counterpart of [`Iterator::take_while()`].
-    #[cfg(TODO)]
+    #[cfg(false)] // TODO
     fn take_while<F> (
         self: Self,
         f: F,
