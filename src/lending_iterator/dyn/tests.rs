@@ -81,4 +81,4 @@ where
         }
     }
     ``` */
-extern {}
+const _: () = ();

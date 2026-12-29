@@ -35,7 +35,6 @@ alloc = []
 
 better-docs = [ # allowed to break MSRV
     "futures",
-    "macro-vis",
 ]
 
 testing = []
@@ -49,12 +48,11 @@ extension-traits.version = "1.0.1"
 macro_rules_attribute.version = "0.2.3"
 never-say-never.version = "6.6.666"
 nougat.version = "0.2.5"
+pastey.version = "0.2.4"
 polonius-the-crab.version = "0.2.1"
 
 futures.optional = true
 futures.version = "0.3.21"
-macro-vis.optional = true
-macro-vis.version = "0.1.1"
 
 [dependencies.lending-iterator-proc_macros]
 path = "src/proc_macros"
@@ -75,5 +73,4 @@ features = [
 ]
 rustdoc-args = [
     "--html-before-content", "fix-docsrs-li-details-summary.html",
-    "--cfg", "doc_nightly",
 ]
